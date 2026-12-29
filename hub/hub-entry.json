@@ -1,0 +1,101 @@
+{
+  "families": {
+    "id": "step",
+    "code": null,
+    "name": "Prototype spherical tokamak",
+    "deviceName": "STEP",
+    "topology": "spherical",
+    "group": "tokamak",
+    "field": "spherical",
+    "fieldTag": "Spherical tokamak",
+    "accent": "#38d9a9",
+    "keyFigure": [
+      "3.6 m",
+      "major radius"
+    ],
+    "hero": "/heroes/hero-step-cutaway.webp",
+    "heroSmall": "/heroes/hero-step-cutaway-900.webp",
+    "heroThumb": "/heroes/hero-step-cutaway-240.webp",
+    "heroAlt": "Double-null plasma inside the outboard liquid-lithium blanket and 16 picture-frame remountable TF coils.",
+    "heroCaption": "STEP · SPP Concept 2024",
+    "status": "Local",
+    "live": false,
+    "external": true,
+    "href": null,
+    "actionLabel": "Open 3D study",
+    "summary": "The UK prototype spherical tokamak powerplant concept. Open a remountable TF coil, separate the centre column, and inspect the double-null divertors.",
+    "lawson": null,
+    "aspect": 0.84,
+    "shortName": "STEP"
+  },
+  "devices": {
+    "id": "step",
+    "name": "STEP",
+    "kind": "Prototype spherical tokamak",
+    "topology": "spherical",
+    "sync": false,
+    "url": null,
+    "status": "local",
+    "description": "The 2024 conceptual design of the UK Spherical Tokamak for Energy Production prototype powerplant at West Burton. Vessel wall, coil coordinates, ports and separations are schematic. Reference only.",
+    "repo": null,
+    "thumb": "/heroes/hero-step-cutaway-900.webp",
+    "thumbLabel": "Double-null plasma inside the outboard liquid-lithium blanket and 16 picture-frame remountable TF coils.",
+    "views": {
+      "cutaway": {
+        "src": "/heroes/hero-step-cutaway.webp",
+        "label": "Concept cutaway",
+        "caption": "Double-null plasma inside the liquid-lithium blanket and remountable TF cage.",
+        "fit": "whole"
+      },
+      "exploded": {
+        "src": "/heroes/step-exploded.webp",
+        "label": "Separated systems",
+        "caption": "Vessel sectors, ports, coils and centre column separated for study.",
+        "fit": "whole"
+      },
+      "detail": {
+        "src": "/heroes/step-detail.webp",
+        "label": "Remountable TF coil",
+        "caption": "Upper limb, three praying-hands joints and four-pancake HTS winding pack.",
+        "fit": "whole"
+      }
+    },
+    "specs": [
+      [
+        "Major radius",
+        "3.6 m"
+      ],
+      [
+        "Aspect ratio",
+        "1.8"
+      ],
+      [
+        "Toroidal field on axis",
+        "3.2 T"
+      ],
+      [
+        "Net electric target",
+        "100–200 MWe"
+      ]
+    ],
+    "links": []
+  },
+  "accent": "#38d9a9",
+  "keyFigure": [
+    "3.6 m",
+    "major radius"
+  ],
+  "lawson": null,
+  "sources": {
+    "S1": "https://doi.org/10.1098/rsta.2023.0414",
+    "S2": "https://doi.org/10.1098/rsta.2023.0407",
+    "S3": "https://doi.org/10.1098/rsta.2023.0408",
+    "S4": "https://doi.org/10.1098/rsta.2023.0415",
+    "S5": "https://doi.org/10.1098/rsta.2023.0406",
+    "S6": "https://doi.org/10.1098/rsta.2023.0410",
+    "S7": "https://doi.org/10.1098/rsta.2023.0404"
+  },
+  "notes": {
+    "scope": "2024 conceptual design projections only. No measured Lawson point."
+  }
+}
