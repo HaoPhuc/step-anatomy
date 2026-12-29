@@ -44,3 +44,34 @@ Open `index.html` in a browser (via a local static server), or `STEP.html` for t
 - **Schematic / assumed:** exact PF and S-coil coordinates, ICS ring cross-sections, vessel wall thickness and 16-sector split, 16 blanket sectors, 32 divertor cassettes, bolted port hardware, take-apart travel distances and plasma glow intensity.
 - **Omitted (`NOT_DRAWN`):** cryostat, hot cell and buildings, EC/EBW gyrotrons and waveguides, tritium extraction and sCO₂ plant, fast resistive control coils, upper/lower limiter belts, coolant manifolds and cryopumps.
 - **Lawson chart:** no measured plasma shot exists for STEP; experimental reference points come from Table I of arXiv:2505.03834 (S9).
+
+<!-- fusion-anatomy-machines:start -->
+## All Fusion Anatomy machines
+
+This repository is one machine in the [Fusion Anatomy Hub](https://github.com/HaoPhuc/fusion-anatomy-hub). Shared viewer code lives in [fusion-anatomy-frame](https://github.com/HaoPhuc/fusion-anatomy-frame), and the build skill is [fusion-machine-anatomy](https://github.com/HaoPhuc/fusion-machine-anatomy).
+
+- [C-2W](https://github.com/HaoPhuc/c-2w-anatomy)
+- [DIII-D](https://github.com/HaoPhuc/diii-d-anatomy)
+- [EU-DEMO](https://github.com/HaoPhuc/eu-demo-anatomy)
+- [FuZE](https://github.com/HaoPhuc/fuze-anatomy)
+- [GDT](https://github.com/HaoPhuc/gdt-anatomy)
+- [ITER](https://github.com/HaoPhuc/iter-anatomy)
+- [JET](https://github.com/HaoPhuc/jet-anatomy)
+- [JT-60SA](https://github.com/HaoPhuc/jt-60sa-anatomy)
+- [LHD](https://github.com/HaoPhuc/lhd-anatomy)
+- [Magnum-PSI](https://github.com/HaoPhuc/magnum-psi-anatomy)
+- [MAST Upgrade](https://github.com/HaoPhuc/mast-u-anatomy)
+- [MinimaK SPM1](https://github.com/HaoPhuc/minimak-spm1-anatomy)
+- [NIF](https://github.com/HaoPhuc/nif-anatomy)
+- [OMEGA](https://github.com/HaoPhuc/omega-anatomy)
+- [Polaris](https://github.com/HaoPhuc/polaris-anatomy)
+- [RFX-mod](https://github.com/HaoPhuc/rfx-mod-anatomy)
+- [SPARC](https://github.com/HaoPhuc/sparc-anatomy)
+- [SSPX](https://github.com/HaoPhuc/sspx-anatomy)
+- **[STEP](https://github.com/HaoPhuc/step-anatomy) (this repository)**
+- [Wendelstein 7-X](https://github.com/HaoPhuc/wendelstein-7x-anatomy)
+- [WEST](https://github.com/HaoPhuc/west-tokamak-anatomy)
+- [Z Machine](https://github.com/HaoPhuc/z-machine-anatomy)
+- [ZETA](https://github.com/HaoPhuc/zeta-anatomy)
+
+<!-- fusion-anatomy-machines:end -->
