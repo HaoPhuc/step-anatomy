@@ -4,7 +4,7 @@ An interactive 3D study anatomy of **STEP** (Spherical Tokamak for Energy Produc
 
 A study reference, not a fabrication drawing or a simulation. Every value on the page shows its source or an honest tag.
 
-Open `index.html` in a browser (via a local static server), or `STEP.html` for the self-contained offline copy in one file. There is no build step.
+Run `npm ci` and `npm run build` with Node 22 or later. Then open `dist/index.html` in a browser, or `dist/STEP.html` for the self-contained offline copy in one file.
 
 ## What is where
 
@@ -15,7 +15,9 @@ Open `index.html` in a browser (via a local static server), or `STEP.html` for t
 | `config.js` | scale, opening view, tones, overview SVG drawing and symmetric double-null plasma glow shader |
 | `machine.css` | styles only this machine needs |
 | `checks/machine.js` | STEP-specific invariants (counts, aspect ratio, containment, PF clearances, sheets, port fasteners) |
-| `frame/`, the other checks, `hub/render.mjs` | shared by every machine; never edited here (`node checks/frame.mjs`) |
+| `page/` | title, icon and name |
+
+The viewer comes from [Fusion Anatomy frame](https://github.com/HaoPhuc/fusion-anatomy-frame) 2.0.0, pinned with its hash in `package-lock.json`.
 
 ## Controls
 
@@ -29,14 +31,14 @@ Open `index.html` in a browser (via a local static server), or `STEP.html` for t
 
 ## Checks
 
-    node checks/frame.mjs --release
-    node checks/check-data.mjs frame/data-kit.js data.js --cite-file index.html --release
-    node checks/check.mjs . checks/smoke.json out/smoke
-    node checks/check.mjs . checks/parity.json out/parity
-    node checks/pack.mjs STEP.html
-    cp STEP.html offline.html && node checks/check.mjs . checks/offline.json out/offline
-    node checks/gate/matrix.mjs --states checks/states.json --quick > out/gate.json && node checks/check.mjs . out/gate.json out/gate
-    node hub/render.mjs step
+| Command | Runs |
+| --- | --- |
+| `npm run check` | data, shared features, offline copy and smoke tests |
+| `npm run release` | the same with no draft value allowed, plus the full layout gate |
+| `npm run check -- parity` | one suite: `data`, `parity`, `offline`, `smoke` or `gate` |
+| `npx fusion-frame pictures step` | the hub pictures; needs Python with Pillow |
+
+Checks need Node 22 or later and Chrome or Edge. Results go to `out/`. On Windows, `$env:CHECK_FLAGS = '--use-angle=d3d11'` makes them use the graphics card.
 
 ## How true it is
 
