@@ -17,7 +17,7 @@ Run `npm ci` and `npm run build` with Node 22 or later. Then open `dist/index.ht
 | `checks/machine.js` | STEP-specific invariants (counts, aspect ratio, containment, PF clearances, sheets, port fasteners) |
 | `page/` | title, icon and name |
 
-The viewer comes from [Fusion Anatomy frame](https://github.com/HaoPhuc/fusion-anatomy-frame) 2.0.0, pinned with its hash in `package-lock.json`.
+The viewer comes from [Fusion Anatomy frame](https://github.com/HaoPhuc/fusion-anatomy-frame) 2.1.0, pinned with its hash in `package-lock.json`.
 
 ## Controls
 
